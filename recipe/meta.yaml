@@ -3,7 +3,7 @@
 
 package:
   name: r-interpretmsspectrum
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 95e1888d030c1333625e0a9efcae5780333257749a82fc17f79317fdd018486e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
